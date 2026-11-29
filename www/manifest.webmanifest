@@ -1,0 +1,9 @@
+{
+  "name": "Pocket Studio",
+  "short_name": "Pocket Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8fc",
+  "theme_color": "#f8e4ee",
+  "icons": []
+}
