@@ -1,0 +1,6 @@
+{
+  "appId": "app.pocketstudio.mobile",
+  "appName": "Pocket Studio",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
